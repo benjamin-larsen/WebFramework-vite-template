@@ -12,6 +12,7 @@
     "vite": "^7.1.2"
   },
   "dependencies": {
-    "webframework": "github:benjamin-larsen/WebFramework"
+    "webframework": "github:benjamin-larsen/WebFramework",
+    "webframework-plugin": "github:benjamin-larsen/WebFramework-plugin"
   }
 }
